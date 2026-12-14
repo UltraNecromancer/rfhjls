@@ -1,0 +1,85 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# ===== 环境变量（含密钥，不入库）=====
+.env
+agent/.env
+java/.env
+next/.env.local
+next/.env
+a-share-mcp/.env
+
+# ===== AI 本地记忆（aim-memory 知识图谱，不入库）=====
+.aim/
+
+# ===== Java / Maven =====
+java/target/
+java/.mvn/wrapper/maven-wrapper.jar
+java/HELP.md
+java/.idea/
+java/*.iml
+java/dependency-reduced-pom.xml
+
+# ===== Next.js / Node =====
+next/node_modules/
+next/.next/
+next/out/
+next/build/
+next/dist/
+next/npm-debug.log*
+next/yarn-debug.log*
+next/yarn-error.log*
+next/.pnp
+next/.pnp.js
+next/tsconfig.tsbuildinfo
+
+# ===== Python (ingestion + agent + a-share-mcp) =====
+ingestion/__pycache__/
+ingestion/.venv/
+ingestion/*.pyc
+ingestion/.pytest_cache/
+agent/**/__pycache__/
+agent/.venv/
+agent/**/*.pyc
+agent/.pytest_cache/
+agent/.coverage
+agent/htmlcov/
+a-share-mcp/.venv/
+a-share-mcp/**/__pycache__/
+a-share-mcp/**/*.pyc
+a-share-mcp/.pytest_cache/
+# a-share-mcp 是獨立 git 倉庫（https://github.com/lolifamily/ashare-mcp.git）
+# 用戶需單獨克隆到此目錄，不入主倉庫
+a-share-mcp/
+
+# ===== Agent 運行時數據（不入庫）=====
+agent/data/
+agent/logs/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# ===== 通用 =====
+.DS_Store
+Thumbs.db
+*.log
+.tmp/
+
+# ===== IDE / 工具配置（不入库）=====
+.devin/
+.vscode/
+.idea/
+
+# ===== 测试截图（不入库）=====
+*.png
+# PWA 图标例外（需要入库）
+!next/public/icon-192.png
+!next/public/icon-512.png
+
+# ===== 服务日志（不入库）=====
+logs/
+
+# ===== Docker 构建产物（不入库）=====
+dist/
+
+# Backup files
+*.bak.*
